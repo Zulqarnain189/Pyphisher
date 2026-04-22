@@ -15,7 +15,7 @@ Cross-Platform: Works on Linux, Termux, and Windows (via WSL).
 ### Installation
 1. Clone the Repository
 Bash
-git clone https://github.com/KasRoudra/PyPhisher
+git clone Link
 cd PyPhisher
 2. Install Dependencies
 Bash
